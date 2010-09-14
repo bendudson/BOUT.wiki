@@ -55,3 +55,16 @@ and similarly for DDATA*
 When there is no processor to send to then it means we're on a boundary and
 hence why there are lines like "if(UDATA_INDEST < 0)" which should ensure
 that boundary conditions are only applied on the actual boundaries.
+
+h1. What is time normalised to?
+
+BOUT++ is a framework for writing simulations, not a single simulation. 
+It is divided into two components: A core library and physics models. The core library doesn't know
+or care what the quantities it's manipulating mean physically, but just treats them as numbers to be manipulated.
+
+What this means is that the normalisation used for lengths, time etc. depend on the physics model code, 
+the equations coded up in the physics_run() function. Each example simulation *should* document the normalisations
+used, either in a manual or the source code. Currently this is a little patchy, but improving.
+
+Common choices are to normalise to the ion cyclotron frequency wci (2fluid.cpp and cousins), or to an Alfven time
+(Length scale / Alfven speed)
