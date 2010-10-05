@@ -1,7 +1,7 @@
 Welcome to the BOUT-- wiki!
 
-A quick guide to [[Installing BOUT++]]
-
 For some brief instructions on getting started with BOUT++, see [[Getting BOUT++]]
+
+A quick guide to [[Installing BOUT++]]
 
 Some [[Frequently Asked Questions]] about BOUT++ (based on a very small sample size at the moment!)
