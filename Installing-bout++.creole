@@ -1,0 +1,33 @@
+= Prerequisites =
+
+{{{BOUT++}}} needs, at the minimum:
+* MPI
+* FFTW
+
+= Configure =
+
+If the prerequsites are installed into common system locations (/usr, /usr/local, /opt/local, or $HOME/local [in that order]) then configure will pick these packages up automatically. Else, you may specify them manually:
+
+{{{
+$ cd /path/to/bout++
+$ cd bout++
+$ ./configure --with-fftw=/path/to/fftw MPICXX=/path/to/mpicxx
+}}}
+
+= Compile =
+
+Then do the usual
+
+{{{
+$ make
+}}}
+
+= Running tests =
+
+If you are still in the bout++ directory, then
+
+{{{
+$ cd examples/advect1d
+$ make
+$ ./gas_compress
+}}}
