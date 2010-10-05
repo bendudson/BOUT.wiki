@@ -1,6 +1,6 @@
 Welcome to the {{{BOUT++}}} wiki!
 
-For some brief instructions on getting started with BOUT++, see [[Getting BOUT++]]
+For some brief instructions on getting started with {{{BOUT++}}}, see [[Getting BOUT++]]
 
 A quick guide to [[Installing BOUT++]]
 
