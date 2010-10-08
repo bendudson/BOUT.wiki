@@ -3,38 +3,47 @@
 {{{BOUT++}}} needs, at the minimum:
 * MPI
 * FFTW
+* NetCDF
 
 = Configure =
 
-If the prerequsites are installed into common system locations (/usr, /usr/local, /opt/local, or $HOME/local [in that order]) then configure will pick these packages up automatically. Else, you may specify them manually:
+If the prerequsites are installed into common system locations (/usr, /usr/local, /opt/local, or {{{$HOME}}}/local [in that order]) then configure will pick these packages up automatically.
 
-{{{
+```console
 $ cd /path/to/bout++
 $ cd bout++
-$ ./configure --with-fftw=/path/to/fftw MPICXX=/path/to/mpicxx
-}}}
+$ ./configure
+```
+
+== Custom Locations ==
+
+Else, you may specify them manually:
+
+```console
+$ ./configure MPICXX=/path/to/mpicxx --with-fftw=/path/to/fftw --with-netcdf=/path/to/netcdf
+```
 
 = Compile =
 
 Then do the usual
 
-{{{
+```console
 $ make
-}}}
+```
 
 = Running tests =
 
 If you are still in the bout++ directory, then
 
-{{{
+```console
 $ cd examples/advect1d
 $ make
 $ ./gas_compress
-}}}
+```
 
 You should hopefully see the following output:
 
-{{{
+```console
 $ ./gas_compress 
 
 BOUT++ version 0.85
@@ -382,4 +391,4 @@ Sim Time  |  RHS evals  | Wall Time |  Calc    Inv   Comm    I/O   SOLVER
 Run finished at  : Tue Oct  5 23:21:12 2010
 
 Run time : 2 s
-}}}
+```
