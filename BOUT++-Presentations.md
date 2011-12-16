@@ -20,4 +20,4 @@ APS-DPP
 
 TTF 2011
 
-* I. Joseph, [Hyper-resitivity](https://github.com/ilonster/pspline/blob/master/EzSpline_README)
+* I. Joseph, [Hyper-resitivity](https://github.com/ilonster/bout-pres/blob/master/joseph/Joseph11_TTFv1.pdf)
