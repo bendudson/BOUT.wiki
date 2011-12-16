@@ -12,8 +12,12 @@ BOUT++ Workshop
 
 APS-DPP
 
-* I. Joseph   
+* I. Joseph  
 * M. Umansky
 * P. Xi
 * T. Xia 
 * X. Xu 
+
+TTF 2011
+
+* I. Joseph, [Hyper-resitivity](https://github.com/ilonster/pspline/blob/master/EzSpline_README)
